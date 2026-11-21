@@ -6,7 +6,7 @@ import { currentUser } from "@clerk/nextjs/server";
 const CATEGORY_PROMPTS = {
   FRONTEND: "React, JavaScript, CSS, performance, accessibility, browser APIs",
   BACKEND:
-    "Node.js, REST APIs, databases, authentication, caching, scalability",
+    "Node.js, REST APIs, databases, authentication, caching, scalability",   
   FULLSTACK:
     "full-stack architecture, API design, state management, deployment",  
   DSA: "data structures, algorithms, time complexity, problem solving",
