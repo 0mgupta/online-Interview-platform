@@ -8,7 +8,7 @@ const CATEGORY_PROMPTS = {
   BACKEND:
     "Node.js, REST APIs, databases, authentication, caching, scalability",
   FULLSTACK:
-    "full-stack architecture, API design, state management, deployment",
+    "full-stack architecture, API design, state management, deployment",  
   DSA: "data structures, algorithms, time complexity, problem solving",
   SYSTEM_DESIGN:
     "distributed systems, scalability, databases, microservices, caching",
