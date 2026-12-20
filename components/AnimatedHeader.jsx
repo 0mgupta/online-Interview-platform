@@ -9,7 +9,7 @@ import Image from "next/image";
 import CreditButton from "./CreditButton";
 import { useRouter, useSearchParams, usePathname } from "next/navigation";
   
-/**
+/**  
  * AnimatedHeader — client wrapper that provides:
  *  1. Slide-down entrance on mount
  *  2. Scroll-aware border/shadow upgrade
