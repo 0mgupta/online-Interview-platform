@@ -7,7 +7,7 @@ Ventriloc speaks in a quiet, editorial voice: warm paper-white canvas, monospace
 
 ## Tokens — Colors
 
-| Name | Value | Token | Role |
+| Name | Value | Token | Role |  
 |------|-------|-------|------|
 | Graphite | `#202020` | `--color-graphite` | Primary text, headings, nav links, icon strokes — the typographic anchor of every surface |
 | Canvas White | `#ffffff` | `--color-canvas-white` | Page background, card elevation, icon fills — the brightest surface in the system |
