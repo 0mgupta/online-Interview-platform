@@ -20,7 +20,7 @@ Ventriloc speaks in a quiet, editorial voice: warm paper-white canvas, monospace
 | Ember Orange | `#ff682c` | `--color-ember-orange` | Orange text accent for links, tags, and emphasized short phrases. Do not promote it to the primary CTA color |
 | Brass | `#816729` | `--color-brass` | Secondary accent for chart strokes, decorative SVG lines, and tag text — a muted warm counterpoint to Ember |
 
-## Tokens — Typography
+## Tokens — Typography   
 
 ### PolySans — Headings and display text — custom neo-grotesque used exclusively at weight 400 with -0.02em tracking creates a whisper-weight editorial authority that no bold headline could replicate · `--font-polysans`
 - **Substitute:** Inter Tight or Space Grotesk at weight 400
